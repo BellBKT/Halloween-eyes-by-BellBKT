@@ -1,0 +1,1 @@
+split-pages build 2026-12-08 15:47 (index.html has no manual card)
