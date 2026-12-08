@@ -13,3 +13,4 @@ Flashing overwrites everything on the board. No pictures are included: bring you
 
 ## Credits
 Firmware is derived from SMDVIBE/Halloween-Pumpkin-ESP32-Eyes and uses the GFX Library for Arduino. Check their licenses before redistributing.
+https://github.com/SMDVIBE/Halloween-Pumpkin-ESP32-Eyes
