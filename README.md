@@ -1,4 +1,5 @@
 # Eye Studio + Flasher: pumpkin eyes
+https://bellbkt.github.io/
 
 Web page that picks your own pictures/GIFs, sets the eye behaviour and screen rotation, and flashes two ESP32-C3 Super Mini boards (MASTER + SLAVE) with GC9A01 round displays over USB (Web Serial). Boards sync over ESP-NOW.
 
